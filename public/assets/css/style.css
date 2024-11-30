@@ -1,0 +1,227 @@
+@charset "utf-8";
+
+/* CSS Document */
+
+/* UI elements style start here ************************************/
+.clearFix{
+	clear:both;
+}
+
+
+/* Style the tab Start */
+div.tab {
+    overflow: hidden;
+    padding:10px 10px;
+    /*border: 1px solid #ccc;*/
+    /*background: linear-gradient(#ef2f2c, #ad221b);*/
+
+}
+div.tab2 {
+    overflow: hidden;
+    /*border: 1px solid #ccc;*/
+    /*background: linear-gradient(#ef2f2c, #ad221b);*/
+
+}
+
+/* Style the buttons inside the tab */
+div.tab button {
+   background-color: #25476a;
+    font-size: 12px;
+    font-weight: normal;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    float: left;
+    /*border: none;*/
+    border: 1px solid #ccc;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    outline: none;
+    cursor: pointer;
+    padding: 14px 16px;
+    transition: 0.3s;
+    color: #fff;
+
+}
+
+
+.tabbutton {
+   background-color: #25476a;
+    font-size: 18px;
+    font-weight: normal;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    float: left;
+    /*border: none;*/
+    border: none;
+    border-radius:5px;
+    outline: none;
+    cursor: pointer;
+    padding:2px 5px;
+    width: 100%;
+    transition: 0.3s;
+    color: #fff;
+    margin-bottom: 5px;
+
+}
+
+/* Change background color of buttons on hover */
+div.tab button:hover {
+    background-color: #000;
+}
+.btntableft:hover {
+background-color: #e5e5e5;
+    color: #fff;
+}
+
+
+
+/* Create an active/current tablink class */
+div.tab button.active {
+    color: #7D1A15;
+    background-color: #e5e5e5;
+    border-bottom: none;
+}
+.activeBtn {
+    color: #7D1A15;
+    background-color: #e5e5e5;
+    border: none;
+    font-size: 18px;
+    font-weight: normal;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+     float: left;
+    /*border: none;*/
+    border-radius:5px;
+    outline: none;
+    cursor: pointer;
+    padding:2px 5px;
+    width: 100%;
+    transition: 0.3s;
+     margin-bottom: 5px;
+
+}
+
+
+/* Style the tab content */
+.tabcontent {
+    display: none;
+    overflow: hidden;
+    padding: 10px 20px;
+}
+/* Style the tab End*/
+.row .one {
+    width: 8.333%;
+}
+.row .two {
+    width: 16.667%;
+}
+.row .three {
+    width: 25%;
+}
+.row .four { 
+    width: 33.333%; 
+}
+.row .five { 
+    width: 41.667%; 
+}
+.row .six { 
+    width: 50%; 
+}
+.row .seven { 
+    width: 58.333%; 
+}
+.row .eight { 
+    width: 66.667%; 
+}
+.row .nine { 
+    width: 75%; 
+}
+.row .ten { 
+    width: 83.333%; 
+}
+.row .eleven { 
+    width: 91.667%; 
+}
+.row .twelve { 
+    width: 100%; 
+}
+.padd0 {
+    padding: 0px !important;
+}
+.columns {
+    float: left;
+    min-height: 1px;
+    padding: 5px 5px 5px 5px;
+    position: relative;
+}
+.studentreport{
+    padding:5px 5px;
+    font-size:14px;
+}
+.studentreport .boxcheck{
+    width:14px;
+    height:14px;
+}
+.btnclass {
+    color: #fff;
+    background-color: #25476a;
+    font-size: 14px;
+    padding:5px 5px;
+    border-color: #fff;
+    border-style: solid;
+    border-width: 0px;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    height: 30px;
+    outline: none;
+    cursor: pointer;
+}
+.bgColor1{
+    background: linear-gradient(#25476a, #5a7591);
+ }
+.bgColor2{
+     background: #eee;
+ }
+.bgColor3{
+     background: #fff;
+ }
+.bgColor4{
+     background: #000;
+ }
+/* Background Color Css End */
+
+/* Color Css Start */
+.Color1{
+    color:#D02E2B;
+}
+.Color2{
+    color:#eee;
+}
+.Color3{
+    color:#fff;
+}
+.Color4{
+    color:#000;
+}
+/* Color Css End */
+.test-upper{
+    text-transform: uppercase;
+}
+
+.textclass {
+    font-size: 14px;
+    font-weight: normal;
+    padding: 3px;
+    border: 1px solid #c4c4c4;
+    border-radius: 3px;
+    -moz-border-radius: 2px;
+    -webkit-border-radius: 2px;
+    overflow: hidden;
+    z-index: -1;
+    width: 100%;
+}
